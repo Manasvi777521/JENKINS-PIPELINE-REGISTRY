@@ -1,7 +1,7 @@
 from flask import Flask
 import os
 app=Flask(__name__)
-@app.route("\")
+@app.route("/")
 def home():
   version=os.getenv("APP_VERSION","v1.0")
   return f"<h1>hello</h1>"
